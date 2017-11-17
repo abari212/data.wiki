@@ -1,0 +1,1 @@
+Math Coding and Analytics is an innovative and inclusive platform with the aims to address Big Data challenges spanning big data integration, big data preparation to big data analytics, combining mathematics with coding.
