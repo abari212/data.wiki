@@ -12,11 +12,11 @@ MCA uses different platforms for coding to develop application in the cloud and 
 R is a programming language and software development environment, which a wide variety of modelling tools for linear and nonlinear modelling, time-series analysis, classification and clustering. It is also highly extensible to process and analyse Big Data in combination with Hadoop and/or Spark.  
 
 ### Hadoop ecosystem for big data
-Hadoop is a framework that uses a Distributed File System (HDFS) to split BIG data to manageable data sets and MapReduce to scale big data processing. Hadoop framework was conceived for distributed storage and distributed processing at Yahoo labs.
+Hadoop is a framework that uses a Distributed File System (HDFS) to split Big Data to manageable data sets and MapReduce to scale big data processing. Hadoop framework was conceived for distributed storage and distributed processing at Yahoo labs.
  
 ### Spark ecosystem
 Spark works on the top of Hadoop, and while Hadoop processes data on disk Spark processes data in memory! 
-Spark and R are used together to scale and speed up big data analytics and data visualisation! 
+Spark and R are thus used together to scale and speed up Big Data analytics and data visualisation! 
 
 ## Reference 
-A book on Big Data Challenges appeared this year at https://www.amazon.com/dp/1521580928?ref_=pe_870760_150889320. A book with coding will follow. 
+A book on Big Data Challenges appeared this year to address Big Data Challenges at https://www.amazon.com/dp/1521580928?ref_=pe_870760_150889320. A new book on coding for Big Data integration, preparation and analytics in under preparation.  
